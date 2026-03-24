@@ -30,7 +30,7 @@ export interface NavLink {
 export const personalInfo: PersonalInfo = {
   name: "stanley ho",
   title: "High School Student",
-  tagline: "junior @ marincatholic",
+  tagline: "junior @ marincatholic, co president of the computer science club",
   email: "stanleyho862@gmail.com",
   github: "https://github.com/stananan",
   linkedin: "https://www.linkedin.com/in/stanley-ho-66748a338/",
@@ -55,15 +55,6 @@ export const projects: Project[] = [
     githubLink: "https://github.com/stananan/cos-visualizer",
     liveLink: "https://stananan.github.io/cos-visualizer/",
     image: "../../cos-visualizer.png",
-  },
-  {
-    id: 3,
-    title: "voluntir",
-    description: "a platform (beta) that connects organizations and volunteers more effectivly than current solutions. in collaboration with nico zametto. this project won 1st @ bullhacks 2026 and honorable mention @ stanghacks 2026",
-    technologies: ["react", "firebase", "claude api", "remotion.js", "leaflet.js", "transformer.js"],
-    githubLink: "https://github.com/MarinCatholicCS/voluntir",
-    liveLink: "https://marincatholiccs.github.io/voluntir/",
-    image: "../../voluntir.png",
   },
   {
     id: 4,
@@ -96,6 +87,58 @@ export const education = {
   ],
 };
 
+export interface Hackathon {
+  id: number;
+  name: string;
+  year: string;
+  project: string;
+  projectDescription: string;
+  award: string;
+  theme?: string;
+  technologies: string[];
+  githubLink: string;
+  liveLink: string;
+}
+
+export const hackathonsDescription = "i love hackathons — building something real under pressure, with people who care as much as you do.";
+
+export const hackathons: Hackathon[] = [
+  {
+    id: 1,
+    name: "bullhacks 2026",
+    year: "2026",
+    project: "voluntir",
+    projectDescription: "a platform that connects organizations and volunteers more effectively than current solutions. built in collaboration with nico zametto",
+    award: "1st place",
+    technologies: ["react", "firebase"],
+    githubLink: "https://github.com/MarinCatholicCS/voluntir",
+    liveLink: "https://marincatholiccs.github.io/voluntir/",
+  },
+  {
+    id: 2,
+    name: "stanghacks 2026",
+    year: "2026",
+    project: "voluntir",
+    projectDescription: "an upgraded and more refined version of voluntir. added maps, ai tools and algorithms, and better user functionality all during the alotted time",
+    award: "honorable mention",
+    technologies: ["react", "firebase", "claude api", "remotion.js", "leaflet.js", "transformer.js"],
+    githubLink: "https://github.com/MarinCatholicCS/voluntir",
+    liveLink: "https://marincatholiccs.github.io/voluntir/",
+  },
+  {
+    id: 3,
+    name: "lancerhacks 2026",
+    year: "2026",
+    project: "terraview",
+    projectDescription: "a historical visualization app that can satisfy all your curiosities about the 'what ifs' in history. prompt to generate 'what if the nazis won ww2', and the interactive map will react accordingly",
+    award: "1st place",
+    theme: "patterns in time",
+    technologies: ["react", "firebase", "vercel", "claude api", "geojson", "leaflet.js"],
+    githubLink: "https://github.com/MarinCatholicCS/terraview",
+    liveLink: "https://terraview-five.vercel.app/",
+  },
+];
+
 export const interests: string[] = [
   "web development",
   "artificial inteligence",
@@ -107,6 +150,6 @@ export const interests: string[] = [
 export const navLinks: NavLink[] = [
   { path: "#home", label: "Home" },
   { path: "#projects", label: "Projects" },
+  { path: "#hackathons", label: "Hackathons" },
   { path: "#about", label: "About" },
-  { path: "#contact", label: "Contact" },
 ];

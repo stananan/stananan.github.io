@@ -2,8 +2,8 @@ import { AnimatedGridPattern } from "./components/ui/animated-grid-pattern";
 import Header from "./components/Header";
 import Home from "./pages/Home";
 import Projects from "./pages/Projects";
+import Hackathons from "./pages/Hackathons";
 import About from "./pages/About";
-import Contact from "./pages/Contact";
 
 function App() {
   return (
@@ -19,8 +19,8 @@ function App() {
       <main className="main-content">
         <Home />
         <Projects />
+        <Hackathons />
         <About />
-        <Contact />
       </main>
     </div>
   );
