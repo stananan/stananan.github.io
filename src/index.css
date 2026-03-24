@@ -14,6 +14,7 @@
   --color-accent: #fff;
   --font-mono: "JetBrains Mono", "Fira Code", ui-monospace, Consolas, "Courier New", monospace;
   --max-width: 800px;
+  --background: #000;
 }
 
 html {
@@ -71,7 +72,7 @@ img {
 }
 
 .section-title {
-  font-size: 0.8rem;
+  font-size: 1.1rem;
   font-weight: 400;
   margin-bottom: 2rem;
   text-transform: uppercase;
@@ -82,6 +83,13 @@ img {
 .section-title::before {
   content: "$ ";
   color: var(--color-fg-dim);
+}
+
+.section-description {
+  font-size: 0.85rem;
+  color: var(--color-fg-dim);
+  margin-top: -1.5rem;
+  margin-bottom: 2rem;
 }
 
 /* Buttons */

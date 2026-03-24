@@ -57,15 +57,6 @@ export const projects: Project[] = [
     image: "../../cos-visualizer.png",
   },
   {
-    id: 3,
-    title: "voluntir",
-    description: "a platform (beta) that connects organizations and volunteers more effectivly than current solutions. in collaboration with nico zametto. this project won 1st @ bullhacks 2026 and honorable mention @ stanghacks 2026",
-    technologies: ["react", "firebase", "claude api", "remotion.js", "leaflet.js", "transformer.js"],
-    githubLink: "https://github.com/MarinCatholicCS/voluntir",
-    liveLink: "https://marincatholiccs.github.io/voluntir/",
-    image: "../../voluntir.png",
-  },
-  {
     id: 4,
     title: "blewit",
     description: "full stack app made in the summer of eighth grade in the class, 'advanced web development'. you can tell it was made by a eighth grader",
@@ -96,6 +87,58 @@ export const education = {
   ],
 };
 
+export interface Hackathon {
+  id: number;
+  name: string;
+  year: string;
+  project: string;
+  projectDescription: string;
+  award: string;
+  theme?: string;
+  technologies: string[];
+  githubLink: string;
+  liveLink: string;
+}
+
+export const hackathonsDescription = "i love hackathons — building something real under pressure, with people who care as much as you do.";
+
+export const hackathons: Hackathon[] = [
+  {
+    id: 1,
+    name: "bullhacks 2026",
+    year: "2026",
+    project: "voluntir",
+    projectDescription: "a platform that connects organizations and volunteers more effectively than current solutions. built in collaboration with nico zametto",
+    award: "1st place",
+    technologies: ["react", "firebase", "claude api", "remotion.js", "leaflet.js", "transformer.js"],
+    githubLink: "https://github.com/MarinCatholicCS/voluntir",
+    liveLink: "https://marincatholiccs.github.io/voluntir/",
+  },
+  {
+    id: 2,
+    name: "stanghacks 2026",
+    year: "2026",
+    project: "voluntir",
+    projectDescription: "an upgraded version of our bullhacks build — we refined the ui, tightened the volunteer-matching logic, and shipped new features based on judge feedback, all within the stanghacks time limit",
+    award: "honorable mention",
+    technologies: ["react", "firebase", "claude api", "remotion.js", "leaflet.js", "transformer.js"],
+    githubLink: "https://github.com/MarinCatholicCS/voluntir",
+    liveLink: "https://marincatholiccs.github.io/voluntir/",
+  },
+  {
+    id: 3,
+    name: "lancer hacks 2026",
+    year: "2026",
+    project: "terraview",
+    projectDescription: "coming soon",
+    award: "1st place",
+    theme: "patterns in time",
+    technologies: [],
+    githubLink: "",
+    liveLink: "",
+  },
+];
+
 export const interests: string[] = [
   "web development",
   "artificial inteligence",
@@ -107,6 +150,6 @@ export const interests: string[] = [
 export const navLinks: NavLink[] = [
   { path: "#home", label: "Home" },
   { path: "#projects", label: "Projects" },
+  { path: "#hackathons", label: "Hackathons" },
   { path: "#about", label: "About" },
-  { path: "#contact", label: "Contact" },
 ];

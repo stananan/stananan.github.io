@@ -30,6 +30,13 @@
   font-weight: 300;
 }
 
+.hero-contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
 @media (max-width: 768px) {
   .hero {
     padding: 4rem 0;
