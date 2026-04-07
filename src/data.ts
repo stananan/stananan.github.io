@@ -30,7 +30,7 @@ export interface NavLink {
 export const personalInfo: PersonalInfo = {
   name: "stanley ho",
   title: "High School Student",
-  tagline: "junior @ marincatholic, co president of the computer science club",
+  tagline: "junior @ marincatholic, co-president of the cs club",
   email: "stanleyho862@gmail.com",
   github: "https://github.com/stananan",
   linkedin: "https://www.linkedin.com/in/stanley-ho-66748a338/",
@@ -100,7 +100,7 @@ export interface Hackathon {
   liveLink: string;
 }
 
-export const hackathonsDescription = "i love hackathons — building something real under pressure, with people who care as much as you do.";
+export const hackathonsDescription = "i like going to hackathons because i get to build out random ideas while being locked inside a venue for hours.";
 
 export const hackathons: Hackathon[] = [
   {
@@ -118,7 +118,7 @@ export const hackathons: Hackathon[] = [
     id: 2,
     name: "stanghacks 2026",
     year: "2026",
-    project: "voluntir",
+    project: "voluntir 2.0",
     projectDescription: "an upgraded and more refined version of voluntir. added maps, ai tools and algorithms, and better user functionality all during the alotted time",
     award: "honorable mention",
     technologies: ["react", "firebase", "claude api", "remotion.js", "leaflet.js", "transformer.js"],
@@ -136,6 +136,30 @@ export const hackathons: Hackathon[] = [
     technologies: ["react", "firebase", "vercel", "claude api", "geojson", "leaflet.js"],
     githubLink: "https://github.com/MarinCatholicCS/terraview",
     liveLink: "https://terraview-five.vercel.app/",
+  },
+  {
+    id: 3,
+    name: "vikinghacks 2026",
+    year: "2026",
+    project: "flipus",
+    projectDescription: "origanlly a project made for ai-generated flipbooks, our team shifted our focus from ai art to human art. flipus is a platform where artists all around the world can contribute together to communal flipbooks.",
+    award: "2st place",
+    theme: "digital art and creativity",
+    technologies: ["react", "firebase", "cloudflare"],
+    githubLink: "https://github.com/MarinCatholicCS/flipus",
+    liveLink: "https://flipus.vercel.app/",
+  },
+  {
+    id: 3,
+    name: "'who is the agent master?' - hosted by fontaine founders",
+    year: "2026",
+    project: "poach",
+    projectDescription: "this was the first hackathon i went that was targeted at adults. our project, poach, is an agentic ai pitch coach that simulates different investors and their reactions to your startup idea which you have to present in less than a minute",
+    award: "did not place",
+    theme: "agentic ai: b2b idea validation",
+    technologies: ["react", "next.js", "claude"],
+    githubLink: "https://poach-gamma.vercel.app/",
+    liveLink: "https://github.com/MarinCatholicCS/poach",
   },
 ];
 

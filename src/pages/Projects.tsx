@@ -18,7 +18,7 @@ function Projects() {
             animateOn="view"
           />
           <DecryptText
-            text="list of programming projects, more are public on my github. some are vibecoded, some are not..."
+            text="list of programming projects, more are listed under 'hackathons' and public on github. some are vibecoded, some are not..."
             as="p"
             className="projects-intro"
             delay={200}
