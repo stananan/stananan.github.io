@@ -20,7 +20,7 @@ function About() {
           <section className="about-section">
             <DecryptText text="Who I Am" as="h2" delay={100} speed={30} animateOn="view" />
             <DecryptText
-              text="currently a high school junior at marin catholic high school. i am the co-president of the computer science club. besides programming, i love playing football and working out. in my free time, i play the piano, sleep, and eat."
+              text="currently a high school junior at marin catholic high school. i am the co-president of the computer science club. besides programming, i love playing football and working out. in my free time, i play the piano, sleep, and eat. creating organizer marinhacks, my high school's first hackathon."
               as="p"
               delay={300}
               speed={20}
